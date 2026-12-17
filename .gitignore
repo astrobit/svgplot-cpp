@@ -10,3 +10,17 @@ install-sh
 install-sh~
 makefile.save
 missing
+.libs/
+Makefile
+config.guess
+config.log
+config.status
+config.sub
+configure.ac
+libsvgplot-cpp.la
+libtool
+ltmain.sh
+svgplot-1.pc
+svgplot-cpp-1.pc
+testsvg
+
