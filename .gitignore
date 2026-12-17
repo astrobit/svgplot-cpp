@@ -23,4 +23,6 @@ ltmain.sh
 svgplot-1.pc
 svgplot-cpp-1.pc
 testsvg
+*.o
+*.lo
 
