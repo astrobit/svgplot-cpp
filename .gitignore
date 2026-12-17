@@ -16,7 +16,6 @@ config.guess
 config.log
 config.status
 config.sub
-configure.ac
 libsvgplot-cpp.la
 libtool
 ltmain.sh
