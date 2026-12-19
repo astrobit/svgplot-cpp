@@ -9,6 +9,7 @@ m4_define([package_auth_email],[bwmulligan@astronaos.com])
 m4_define([api_version], [package_version_major])
 
 AC_PREREQ([2.69])
+LT_PREREQ([2.4.6])
 AC_INIT([svgplot-cpp],
         [package_version_major.package_version_minor.package_version_micro],
         [astrobit2@yahoo.com],
