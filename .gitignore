@@ -2,7 +2,6 @@ aclocal.m4
 autom4te.cache/
 build/
 configure~
-depcomp
 install-sh~
 makefile.save
 .libs/
