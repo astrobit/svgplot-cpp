@@ -22,4 +22,4 @@ svgplot-cpp-1.pc
 testsvg
 *.o
 *.lo
-
+src/.libs
