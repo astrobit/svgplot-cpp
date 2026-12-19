@@ -5,7 +5,6 @@ configure~
 depcomp
 install-sh~
 makefile.save
-missing
 .libs/
 Makefile
 config.log
