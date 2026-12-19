@@ -16,3 +16,15 @@ testsvg
 *.o
 *.lo
 src/.libs
+src/.deps
+Makefile.in
+compile
+config.guess
+config.sub
+configure
+depcomp
+install-sh
+libtool
+ltmain.sh
+missing
+
