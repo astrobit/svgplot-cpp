@@ -1,5 +1,4 @@
 AUTOMAKE_OPTIONS = foreign subdir-objects
-ACLOCAL_AMFLAGS = -I ../m4
 AM_CPPFLAGS = -I${srcdir}/include ${xio_CFLAGS} ${xstdlib_CFLAGS}
 
 lib_LTLIBRARIES = libsvgplot-cpp.la
